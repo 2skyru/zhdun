@@ -43,7 +43,10 @@ apksigner sign --ks ~/.android/debug.keystore --ks-key-alias androiddebugkey \
 adb install -r app/build/outputs/apk/release/app-release-signed.apk
 ```
 
-Собранный APK: [zhdun-30kb.apk](zhdun-30kb.apk) (29.0 КБ).
+Собранный APK: [Releases → v1.0.0](https://github.com/2skyru/zhdun/releases/tag/v1.0.0) или
+[zhdun-30kb.apk](zhdun-30kb.apk) (29.0 КБ).
+
+Лицензия: [MIT](LICENSE).
 
 Запуск предустановки из adb:
 
