@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:shortcutId="p300"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc5_short"
+        android:shortcutLongLabel="@string/sc5_long">
+        <intent
+            android:action="ru.test.timer.PRESET"
+            android:data="timer://300"
+            android:targetPackage="ru.test.timer"
+            android:targetClass="ru.test.timer.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="p600"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc10_short"
+        android:shortcutLongLabel="@string/sc10_long">
+        <intent
+            android:action="ru.test.timer.PRESET"
+            android:data="timer://600"
+            android:targetPackage="ru.test.timer"
+            android:targetClass="ru.test.timer.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="p900"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc15_short"
+        android:shortcutLongLabel="@string/sc15_long">
+        <intent
+            android:action="ru.test.timer.PRESET"
+            android:data="timer://900"
+            android:targetPackage="ru.test.timer"
+            android:targetClass="ru.test.timer.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="p1800"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc30_short"
+        android:shortcutLongLabel="@string/sc30_long">
+        <intent
+            android:action="ru.test.timer.PRESET"
+            android:data="timer://1800"
+            android:targetPackage="ru.test.timer"
+            android:targetClass="ru.test.timer.MainActivity" />
+    </shortcut>
+
+</shortcuts>

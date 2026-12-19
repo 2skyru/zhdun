@@ -1,0 +1,10 @@
+<resources>
+    <string name="sc5_short">5 мин</string>
+    <string name="sc5_long">Таймер на 5 минут</string>
+    <string name="sc10_short">10 мин</string>
+    <string name="sc10_long">Таймер на 10 минут</string>
+    <string name="sc15_short">15 мин</string>
+    <string name="sc15_long">Таймер на 15 минут</string>
+    <string name="sc30_short">30 мин</string>
+    <string name="sc30_long">Таймер на 30 минут</string>
+</resources>

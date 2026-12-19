@@ -1,0 +1,17 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'ru.test.timer'
+
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'ru.test.timer'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+}
